@@ -42,6 +42,7 @@ Projects offering pay-per-call APIs via x402.
 | [AsterPay](https://asterpay.io) | EUR settlement layer for AI agent commerce. Market data, sentiment, DeFi analytics, whale tracking, and more. | 13 | EUR (SEPA Instant) | ✅ Live |
 | [CDAS](https://x402.org/ecosystem) | Crypto Data Analytics Service | - | USDC | ✅ Live |
 | [JMT x402 Agent Tools](https://jmt-x402-proxy.jmthomasofficial.workers.dev) | 25 paid endpoints: web search, AI analysis, crypto data, SEC filings, company intel, news briefing, sentiment, macro dashboard. USDC on Base. | 25 | USDC (Base) | ✅ Live |
+| [Porchlight Bots](https://porchlightbots.com) | 212 live datasets sold per confirmed row at $0.02/row, no API key. [Pricing/docs](https://porchlightbots.com/x402/pricing). | 212 | USDC (Base) | ✅ Live |
 
 > **Add your project!** Open a PR to add your x402-enabled service.
 
@@ -58,6 +59,7 @@ MCP (Model Context Protocol) servers that enable AI agents to interact with x402
 | Name | Package | Description |
 |------|---------|-------------|
 | [AsterPay MCP Server](https://github.com/timolein74/asterpay-mcp-server) | `@asterpay/mcp-server` | 13 data endpoints for Claude, Cursor, and MCP-compatible AI agents. |
+| [Porchlight Bots MCP Server](https://porchlightbots.com/mcp) | `https://porchlightbots.com/mcp` | Remote MCP server for 212 x402 datasets at $0.02/row in USDC on Base. |
 
 ## Tools & Infrastructure
 
